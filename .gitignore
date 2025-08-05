@@ -1,0 +1,10 @@
+# Ignore class files
+*.class
+
+# Ignore target folder
+target/
+
+# Ignore Eclipse files
+.settings/
+.project
+.classpath
